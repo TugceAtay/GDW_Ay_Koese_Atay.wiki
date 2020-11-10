@@ -1,4 +1,4 @@
-# Welcome to the GDW_Ay_Koese_Atay wiki!
+# Willkommen auf unserem GitHub GDW_Ay_Koese_Atay
 
 
 ## Mitglieder der Gruppe sind:
