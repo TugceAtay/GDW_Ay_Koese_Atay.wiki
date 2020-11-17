@@ -1,1 +1,0 @@
-https://github.com/TugceAtay/GDW_Ay_Koese_Atay/blob/main/Domaenenmodelle/Dom%C3%A4nenmodell%20(%20Schule%20).png
