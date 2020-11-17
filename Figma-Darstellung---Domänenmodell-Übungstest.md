@@ -1,1 +1,0 @@
-![](https://github.com/TugceAtay/GDW_Ay_Koese_Atay/blob/main/Domaenenmodelle/Wireframe%20%C3%9CBUNGSTEST.pdf)
