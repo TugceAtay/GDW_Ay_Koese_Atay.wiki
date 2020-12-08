@@ -1,0 +1,22 @@
+Als Gruppe haben wir mindestens ca. 3 Mal in der Woche Meetings per Zoom gehalten, um die Organisation zu bestimmen, Problemlösungen zu finden und die Themen zu besprechen. Die Aufgabenblätter haben wir gemeinsam per Zoom zusammen gelöst. 
+
+Die Gruppearbeit ist bis jetzt angenehm. Bei Problemen und offenen Fragen, ist jedes Gruppenmitglied hilfsbereit.  Die Kommunikation wird in der Regel immer übers WhatsApp, Discord oder Zoom durchgeführt. Ich finde es ebenso gut, dass jeder seinen Teil fair beileistet. 
+
+Durch meine vergangene Ausbildung als staatlich geprüfter Medieninformatiker und als Selbstständiger Webentwickler, haben mich meine Vorkenntnisse bei meinem Lernprozess unterstützt, was zugleich zu meinen Stärken zählt.  Durch das Modul „GDW“, habe ich natürlich auch eine Menge neue Kenntnisse erlernt. Durch meine Recherchen im Netz, konnte ich folgende Punkte für mich selbst erlernen. 
+
+Lernen der Grundlagen von Javascript. 
+Umgang mit PHP-Storm. 
+Lernen von GIT und GITHUB. 
+Bearbeiten von Übungsaufgaben im TH-koeln-ilias. 
+Einstieg ins Node Js – Theorie und Praktisch.
+Arbeiten mit POSTMAN 
+Umsetzung von RESTful API:
+o	Routes, Controllers, Models. 
+o	Express. 
+o	Middleware. 
+o	Mongoose. 
+o	GET, POST, UPDATE, DELETE. 
+o	Parser & Morgan. 
+ 
+
+
