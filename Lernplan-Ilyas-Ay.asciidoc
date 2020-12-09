@@ -13,6 +13,7 @@
 - Einstieg ins Node.js – Theorie und Praktisch.
 - Arbeiten mit POSTMAN.
 - Recherchieren von Externen APIs. 
+- Einrichten und anwenden von Mongodb
 - Zusammenarbeit in der Gruppe => Kommunikation, Problemlösungsfindung, Umsetzung der Aufgaben. 
 - Einarbeitung und Umsetzung von Rest.
 - Recherchieren des Wiki-Github. 
@@ -41,3 +42,42 @@ Natürlich gab es immer wieder mal Meinungsverschiedenheiten. Dennoch haben wir 
 Die Gruppenarbeit ist bis jetzt angenehm. Bei Problemen und offenen Fragen, ist jedes Gruppenmitglied hilfsbereit.  Die Kommunikation wird in der Regel immer übers WhatsApp, Discord oder Zoom durchgeführt. Ich finde es ebenso gut, dass jeder seinen Teil fair beileistet. 
 
 Ich habe eine Menge Recherche über GitHub und Javascript durchgeführt. Durch meine vergangene Ausbildung als staatlich geprüfter Medieninformatiker und als Selbstständiger Webentwickler, haben mich meine Vorkenntnisse bei meinem Lernprozess unterstützt, was zugleich zu meinen Stärken zählt.  Durch das Modul „GDW“, habe ich natürlich auch eine Menge neue Kenntnisse erlernt. Durch meine Recherchen im Netz, konnte ich folgende Punkte für mich selbst erlernen. 
+
+### Quellen
+**Javascript – Grundlagen:**
+
+https://www.javascript-kurs.de/
+
+**Git & Github**
+
+https://www.youtube.com/watch?v=9RbU-h0NH0A&list=PLNmsVeXQZj7rbmmqb1Lt_RGU4DEhelTrR&index=1&ab_channel=TheMorpheusTutorials
+
+**Einstieg Node Js** 
+
+https://www.youtube.com/watch?v=g3Tt8ZozKWU&list=PL6QrD7_cU23kaZ05MvixcoJ5vctRD1qgC&ab_channel=thenativewebGmbH
+
+**Erstellung von RESTful API**
+
+https://www.youtube.com/watch?v=0oXYLzuucwE&list=PL55RiY5tL51q4D-B63KBnygU6opNPFk_q&ab_channel=Academind
+
+**POSTMAN**
+
+https://web.postman.co/
+
+**Mongo**
+
+https://www.mongodb.com/de
+
+**Middleware**
+
+https://expressjs.com/de/guide/using-middleware.html
+
+https://www.cloudcomputing-insider.de/was-ist-middleware-a-611085/
+
+**CORS**
+
+https://developer.mozilla.org/de/docs/Web/HTTP/CORS
+
+**REST API**
+
+https://www.datacenter-insider.de/was-ist-rest-api-a-714434/
