@@ -16,6 +16,7 @@
 - Zusammenarbeit in der Gruppe => Kommunikation, Problemlösungsfindung, Umsetzung der Aufgaben. 
 - Einarbeitung und Umsetzung von Rest.
 - Recherchieren des Wiki-Github. 
+----
 Umsetzung von RESTful API:
 - Routes, Controllers, Models. 
 - NPM.
@@ -24,6 +25,8 @@ Umsetzung von RESTful API:
 - Mongoose.
 - GET, POST, UPDATE, DELETE. 
 - Parser & Morgan. 
+----
+
 
 
 ### Lernprozess
