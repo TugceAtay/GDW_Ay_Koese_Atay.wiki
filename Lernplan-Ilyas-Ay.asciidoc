@@ -1,3 +1,40 @@
 
 
 
+# Lernplan Ilyas Ay
+
+**Martikelnummer: 11117487**
+
+### Lernerfolge 
+- Lernen der Grundlagen von Javascript. 
+- Umgang mit PHP-Storm => Github verbinden, comitten, pushen. 
+- Lernen von GIT und GITHUB => Einarbeiten und Anwenden. 
+- Bearbeiten bzw. Einarbeiten der Übungsaufgaben (Javascript). 
+- Einstieg ins Node.js – Theorie und Praktisch.
+- Arbeiten mit POSTMAN.
+- Recherchieren von Externen APIs. 
+- Zusammenarbeit in der Gruppe => Kommunikation, Problemlösungsfindung, Umsetzung der Aufgaben. 
+- Einarbeitung und Umsetzung von Rest.
+- Recherchieren des Wiki-Github. 
+Umsetzung von RESTful API:
+- Routes, Controllers, Models. 
+- NPM.
+- Express. 
+- Middleware.
+- Mongoose.
+- GET, POST, UPDATE, DELETE. 
+- Parser & Morgan. 
+
+
+### Lernprozess
+Als Gruppe haben wir mindestens ca. 3 Mal in der Woche Meetings per Zoom gehalten, um die Organisation zu bestimmen, Problemlösungen zu finden und die Themen zu besprechen. Unser Projektthema haben wir ebenso über Zoom besprochen und uns entschieden. Um die einzelnen Aufgaben zu lösen, hat jeder für sich die jeweiligen Themengebiete im Internet recherchiert und diese Recherchen gemeinsam bei dem Meeting ausgetauscht.
+
+Die Aufgabenblätter haben wir gemeinsam per Zoom zusammen gelöst. Wir haben alle zusammen in der Gruppe erkannt, dass bei der Programmierung jedes Teammitglied einen anderen Lösungsweg hat, da auch jeder sein eigenes Programmierstil bzw. Logisches Denken nutzen konnte.
+
+Die Aufgabenblätter haben wir gemeinsam per Zoom zusammen gelöst. Wir haben alle zusammen in der Gruppe erkannt, dass bei der Programmierung jedes Teammitglied einen anderen Lösungsweg hat, da auch jeder sein eigenes Programmierstil bzw. Logisches Denken nutzen konnte.
+
+Natürlich gab es immer wieder mal Meinungsverschiedenheiten. Dennoch haben wir jedes Mal einen Lösungsweg gefunden und uns auch in der Gruppe gemeinsam am sinnvollsten entschieden. 
+
+Die Gruppenarbeit ist bis jetzt angenehm. Bei Problemen und offenen Fragen, ist jedes Gruppenmitglied hilfsbereit.  Die Kommunikation wird in der Regel immer übers WhatsApp, Discord oder Zoom durchgeführt. Ich finde es ebenso gut, dass jeder seinen Teil fair beileistet. 
+
+Ich habe eine Menge Recherche über GitHub und Javascript durchgeführt. Durch meine vergangene Ausbildung als staatlich geprüfter Medieninformatiker und als Selbstständiger Webentwickler, haben mich meine Vorkenntnisse bei meinem Lernprozess unterstützt, was zugleich zu meinen Stärken zählt.  Durch das Modul „GDW“, habe ich natürlich auch eine Menge neue Kenntnisse erlernt. Durch meine Recherchen im Netz, konnte ich folgende Punkte für mich selbst erlernen. 
