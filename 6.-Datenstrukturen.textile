@@ -39,6 +39,7 @@ module.exports = mongoose.model('Lernstoff', lernstoffSchema);
 
 const mongoose = require('mongoose');
 
+**Schema: lehrer.js**
 const lehrerSchema = mongoose.Schema({
     _id: mongoose.Schema.Types.ObjectId,
     vorname: {type: String, required: true}, 
