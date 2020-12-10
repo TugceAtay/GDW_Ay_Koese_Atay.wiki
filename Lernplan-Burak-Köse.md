@@ -1,7 +1,7 @@
 Martikelnummer: 11133127
 
 ### Lernerfolge
-• Themen recherchieren
+• Themen recherchieren \n
 • Expose angefertigt
 • Problem Definition beschrieben
 • Problemlösung beschrieben
