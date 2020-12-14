@@ -4,9 +4,9 @@ Eine grobe Einteilung der Aufgaben innerhalb in der Gruppe
 
 | | Burak | Ilyas | Tugce |
 |-------- | ----- | ----- | ----- |
-|Node.js einarbeiten |  |  |  |
-|einarbeiten GitHub |  |  |  |
-|verwenden von GitHub |  |  |  |
+|Node.js einarbeiten | - | - | - |
+|einarbeiten GitHub | - | - | - |
+|verwenden von GitHub | - | - | - |
 |Projektidee identifizieren | 40% | 30% | 30% |
 |Expose | 50% | 25% | 25% |
 |Problemszenario | 40% | 30% | 30% |
@@ -15,5 +15,5 @@ Eine grobe Einteilung der Aufgaben innerhalb in der Gruppe
 |Ressourcen | 25% | 25% | 50% |
 |Datenstrukturen | 15% | 60% | 25% |
 |Rest Modell | 25% | 35% | 50% |
-|Proof of Concept | 15 | 65 | 20 |
-|**Summe** | **295** | **320** | **295** |
+|Proof of Concept | 15% | 65% | 20% |
+|**Summe** | **295%** | **320%** | **295%** |
