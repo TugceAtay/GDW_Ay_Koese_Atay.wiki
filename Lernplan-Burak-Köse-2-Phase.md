@@ -1,4 +1,4 @@
-###Lernplan für die 2. Phase Burak Köse
+### Lernplan für die 2. Phase Burak Köse
 
 ## Lernerfolge:
 -	Weiterentwicklung des Domänenmodells
